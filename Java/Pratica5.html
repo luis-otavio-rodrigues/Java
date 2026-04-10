@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let c = Number(prompt("digite sua temperatura em °C"))
+
+        let f =  (c * 9/5) + 32
+
+        let mensagem = "Celsius: " + c + "°C\n"
+mensagem += "Fahrenheit: " + f + "°F\n"
+
+
+if (c >= -5 && c <= 15) {
+    document.body.style.backgroundColor = "blue"
+    mensagem += "Clima: FRIO"
+} else if (c >= 16 && c <= 25) {
+    document.body.style.backgroundColor = "green"
+    mensagem += "Clima: AGRADÁVEL"
+} else if (c >= 26) {
+    document.body.style.backgroundColor = "red"
+    mensagem += "Clima: CALOR"
+} else {
+    mensagem += "Temperatura fora da faixa"
+}
+
+
+alert(mensagem);
+    </script>
+</body>
+</html>

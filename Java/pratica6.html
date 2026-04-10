@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let dia = Number(prompt("Digite o dia:"));
+let mes = Number(prompt("Digite o mês (1-12):"));
+
+let estacao = "";
+let imagem = "";
+
+if ((mes == 12 && dia >= 21) || (mes <= 3 && (mes < 3 || dia <= 20))) {
+    estacao = "Verão";
+    imagem = "verao.jpg";
+}
+else if ((mes == 3 && dia >= 21) || (mes > 3 && mes < 6) || (mes == 6 && dia <= 20)) {
+    estacao = "Outono";
+    imagem = "outono.jpg";
+}
+else if ((mes == 6 && dia >= 21) || (mes > 6 && mes < 9) || (mes == 9 && dia <= 22)) {
+    estacao = "Inverno";
+    imagem = "inverno.jpg";
+}
+else {
+    estacao = "Primavera";
+    imagem = "primavera.jpg";
+}
+
+alert("Estação: " + estacao);
+
+document.body.innerHTML += "<br><img src='" + imagem + "' width='300'>";
+    </script>
+</body>
+</html>
